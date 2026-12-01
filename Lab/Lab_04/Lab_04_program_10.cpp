@@ -15,7 +15,7 @@ public:
     void input(){
         Node* current = NULL;
         int n;
-        cout<<"How many nodes you wanr to Create? ";
+        cout<<"How many nodes you want to Create? ";
         cin>>n;
         for(int i = 1;i <= n;i++){
             Node* newNode = new Node; //alocate memory
