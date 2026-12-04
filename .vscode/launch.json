@@ -2,14 +2,28 @@
   "version": "0.2.0",
   "configurations": [
     {
+      "name": "Debug CivicFix",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/backend-cpp/civicfix.exe",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}",
+      "environment": [],
+      "externalConsole": false,
+      "MIMode": "gdb",
+      "miDebuggerPath": "C:/msys64/ucrt64/bin/gdb.exe",
+      "preLaunchTask": "Build CivicFix"
+    },
+    {
       "name": "C/C++ Runner: Debug Session",
       "type": "cppdbg",
       "request": "launch",
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "d:/UNI/Semister_3/DSA/Lab/VS/Lab/Lab_08",
-      "program": "d:/UNI/Semister_3/DSA/Lab/VS/Lab/Lab_08/build/Debug/outDebug",
+      "cwd": "d:/UNI/Semister_3/DSA/Lab/VS/Sem_proj/CIvicFix-Pakistan/backend-cpp/src",
+      "program": "d:/UNI/Semister_3/DSA/Lab/VS/Sem_proj/CIvicFix-Pakistan/backend-cpp/src/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
